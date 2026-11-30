@@ -1,8 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "env": {
-    "ENABLE_TOOL_SEARCH": "true",
-    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
+    "CLAUDE_CODE_PLUGIN_DIRS": "/Users/joey/.claude/mods/coding-gym",
+    "ENABLE_TOOL_SEARCH": "true"
   },
   "permissions": {
     "allow": [
@@ -39,6 +40,47 @@
   },
   "model": "opus[1m]",
   "hooks": {
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/joey/.config/iterm2/cc-status"
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/joey/.config/iterm2/cc-status"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.file_path // .tool_response.filePath // empty' | { read -r f; echo \"$f\" | grep -q '/plans/' && afplay /System/Library/Sounds/Pop.aiff & } 2>/dev/null || true",
+            "timeout": 5,
+            "statusMessage": "Checking for plan update..."
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/joey/.config/iterm2/cc-status"
+          }
+        ]
+      }
+    ],
     "PreToolUse": [
       {
         "matcher": "Bash",
@@ -59,55 +101,98 @@
             "timeout": 10
           }
         ]
-      }
-    ],
-    "PostToolUse": [
+      },
       {
-        "matcher": "Write|Edit",
         "hooks": [
           {
             "type": "command",
-            "command": "jq -r '.tool_input.file_path // .tool_response.filePath // empty' | { read -r f; echo \"$f\" | grep -q '/plans/' && afplay /System/Library/Sounds/Pop.aiff & } 2>/dev/null || true",
-            "timeout": 5,
-            "statusMessage": "Checking for plan update..."
+            "command": "/Users/joey/.config/iterm2/cc-status"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/joey/.config/iterm2/cc-status"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/joey/.config/iterm2/cc-status"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/joey/.config/iterm2/cc-status"
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/joey/.config/iterm2/cc-status"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/joey/.config/iterm2/cc-status"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/joey/.config/iterm2/cc-status"
           }
         ]
       }
     ]
   },
   "enabledPlugins": {
-    "telegram@claude-plugins-official": false,
-    "ponytail@ponytail": true,
-    "sf@sf": true,
-    "portal@portal": false,
-    "shunt@portal": false,
     "podium-reporter@eengelking-marketplace": false,
-    "tool-skins@joey-mods": true,
-    "savvy-progress@joey-savvy": true
+    "ponytail@ponytail": true,
+    "portal@portal": false,
+    "savvy-progress@joey-savvy": true,
+    "sf@sf": true,
+    "shunt@portal": false,
+    "telegram@claude-plugins-official": false,
+    "tool-skins@joey-mods": true
   },
   "extraKnownMarketplaces": {
-    "ponytail": {
+    "eengelking-marketplace": {
       "source": {
         "source": "github",
-        "repo": "DietrichGebert/ponytail"
-      }
-    },
-    "portal": {
-      "source": {
-        "source": "github",
-        "repo": "spotify/portal-ai-plugins"
+        "repo": "eengelking/skills"
       }
     },
     "ff": {
       "source": {
         "source": "directory",
         "path": "/Users/joey/.claude/local-plugins/ff"
-      }
-    },
-    "eengelking-marketplace": {
-      "source": {
-        "source": "github",
-        "repo": "eengelking/skills"
       }
     },
     "joey-mods": {
@@ -121,32 +206,50 @@
         "source": "directory",
         "path": "/Users/joey/.claude/dev-mods/13f35a49-2b88-4681-8fbd-5fe9a6c38110/savvy-progress"
       }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "portal": {
+      "source": {
+        "source": "github",
+        "repo": "spotify/portal-ai-plugins"
+      }
     }
   },
   "outputStyle": "Concise",
   "effortLevel": "high",
+  "advisorModel": "opus",
   "pluginConfigs": {
     "ff@ff": {
       "options": {
         "branchPrefix": "joeydwonczyk",
-        "prAssignee": "dwonczykj",
         "linearProject": "Product Engineering",
+        "prAssignee": "dwonczykj",
         "worktreeRoot": "~/FyxerGh/fyxer-web-app-trees"
       }
     },
     "podium-reporter@eengelking-marketplace": {
       "options": {
-        "serverUrl": "http://127.0.0.1:4317",
-        "showStatus": true,
+        "activityFeed": false,
         "explainFailures": false,
         "fullPrompts": false,
-        "activityFeed": false,
-        "respond": "off"
+        "respond": "off",
+        "serverUrl": "http://127.0.0.1:4317",
+        "showStatus": true
       }
     },
     "tool-skins@joey-mods": {
       "options": {
         "theme": "nord"
+      }
+    },
+    "sf@sf": {
+      "options": {
+        "linearProject": "<project name>"
       }
     }
   },

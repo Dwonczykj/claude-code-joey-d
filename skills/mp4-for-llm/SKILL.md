@@ -47,6 +47,38 @@ A 60s clip at `fps=1` = 60 frames. Watch the count — each frame is tokens. If 
 
 Pass the resulting `.jpg`(s) as image input. For the contact sheet, tell the model the frames are chronological left-to-right, top-to-bottom, and give it the fps so it can place any tile in time (`tile N / fps` seconds).
 
+## Audio: transcribe and line it up with the frames
+
+Screen recordings often carry spoken instructions. Frames alone lose them, so check for an audio stream and transcribe it.
+
+```bash
+ffprobe -v error -select_streams a -show_entries stream=codec_type -of csv=p=0 INPUT.mp4
+```
+
+No output means the video is silent: skip this section. Otherwise extract 16 kHz mono audio and transcribe with `whisper-cli` (whisper.cpp, `brew install whisper-cpp`), which runs locally, so recordings never leave the machine:
+
+```bash
+ffmpeg -i INPUT.mp4 -vn -ac 1 -ar 16000 audio.wav
+whisper-cli -m ~/.cache/whisper/ggml-base.en.bin -f audio.wav -osrt -of audio
+```
+
+The model is a one-off download (`ggml-base.en.bin`, about 140 MB, from `https://huggingface.co/ggerganov/whisper.cpp`); ask the user before fetching it. The `ggml-tiny.bin` stub under `/opt/homebrew/share/whisper-cpp` is for tests only and gives no usable transcript.
+
+This writes `audio.srt`. Attach each segment to the frame it starts in (`floor(start_seconds * fps)`, using the same `fps` as the frames; frame files are numbered from 1, so add 1):
+
+```bash
+python3 -I - <<'EOF'
+import re
+FPS = 1  # same fps as the frame extraction
+for m in re.finditer(r"(\d+):(\d+):(\d+),(\d+) --> .*\n(.+)", open("audio.srt").read()):
+    h, mi, s, ms, text = m.groups()
+    t = int(h) * 3600 + int(mi) * 60 + int(s) + int(ms) / 1000
+    print(f"frame_{int(t * FPS) + 1:04d} ({t:.0f}s): {text}")
+EOF
+```
+
+Give the model the frames and this timeline together. Treat the speech as instructions about what the frames show, for example "frame_0012 (11s): now click the Settings tab".
+
 ## Notes
 
 - Works for any ffmpeg-readable container (mov, webm, mkv, avi), not just mp4.

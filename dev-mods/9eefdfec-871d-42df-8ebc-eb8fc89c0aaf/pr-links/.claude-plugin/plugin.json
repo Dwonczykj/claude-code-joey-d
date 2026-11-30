@@ -1,0 +1,1 @@
+{ "name": "pr-links", "version": "0.1.0", "description": "Links bare PR numbers (#15655) to the repo's GitHub PRs and Linear keys (PRE-123, ENT-45) to Linear issues in Claude's replies" }

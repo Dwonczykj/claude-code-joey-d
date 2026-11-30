@@ -1,6 +1,6 @@
 ---
 name: deployment-PR-check-my-comments
-description: Triage the staging→production release PR for review comments assigned to Joey or touching his merged work, then approve and react in the deploy Slack thread. Use when Joey pastes the "Prod release" / "Deployment staging to main web-app" Slack link, says "check my comments on the release PR", "deployment PR check", or "/deployment-PR-check-my-comments".
+description: Triage the staging→production release PR for review comments assigned to Joey or touching his merged work, then approve and reply in the deploy Slack thread. Use when Joey pastes the "Prod release" / "Deployment staging to main web-app" Slack link, says "check my comments on the release PR", "deployment PR check", or "/deployment-PR-check-my-comments".
 ---
 
 # Deployment PR: check my comments
@@ -36,14 +36,14 @@ A Slack message link to the deploy thread (channel `C08J0D54FV2`, "Prod release:
 
 6. **Unblock and report in Slack** (only after in-scope comments are handled):
    - **Approve the PR as Joey**: `gh pr review <n> --repo Fyxer-AI/web-app --approve`.
-   - **React/reply in the deploy thread**:
+   - **Reply in the deploy thread** (a thread reply, never an emoji reaction):
      - Nothing was assigned to Joey and nothing to do → **✅**.
      - Comments were addressed → **"comments replied and actioned - not blocking ✅"**.
      - There's a blocker → **🔴** + "blocker, [detail]" + link to the comment(s), and do **not** approve.
 
-## Slack reaction caveat
+## Slack: replies only, no reactions
 
-The Slack connector here exposes no add-reaction tool. Post the ✅ / message as a **thread reply** (`slack_send_message` with `thread_ts` = parent). Say in the reply-back to Joey that it's a reply not a native reaction, in case he wants to swap it for an emoji reaction himself.
+Never add an emoji reaction to the deploy thread, even if a reaction tool is available. Always post the ✅ / message as a **thread reply** (`slack_send_message` with `thread_ts` = parent). Don't mention reactions in the reply-back to Joey.
 
 ## Notes
 

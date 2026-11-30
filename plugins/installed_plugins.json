@@ -18,15 +18,32 @@
         "installedAt": "2026-06-29T07:14:38.059Z",
         "lastUpdated": "2026-06-29T07:14:38.059Z",
         "gitCommitSha": "bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324"
+      },
+      {
+        "scope": "project",
+        "projectPath": "/Users/joey",
+        "installPath": "/Users/joey/.claude/plugins/cache/ponytail/ponytail/4.8.4",
+        "version": "4.8.4",
+        "installedAt": "2026-11-11T09:46:55.420Z",
+        "lastUpdated": "2026-11-11T09:46:55.420Z",
+        "gitCommitSha": "bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324"
       }
     ],
     "sf@sf": [
       {
         "scope": "user",
-        "installPath": "/Users/joey/.claude/plugins/cache/sf/sf/0.7.30",
-        "version": "0.7.30",
+        "installPath": "/Users/joey/.claude/plugins/cache/sf/sf/0.8.10",
+        "version": "0.8.10",
         "installedAt": "2026-08-26T07:49:55.821Z",
-        "lastUpdated": "2026-10-20T06:07:44.933Z"
+        "lastUpdated": "2026-11-16T13:34:16.512Z"
+      },
+      {
+        "scope": "project",
+        "projectPath": "/Users/joey",
+        "installPath": "/Users/joey/.claude/plugins/cache/sf/sf/0.8.6",
+        "version": "0.8.6",
+        "installedAt": "2026-11-11T09:46:55.420Z",
+        "lastUpdated": "2026-11-11T09:46:55.420Z"
       }
     ],
     "portal@portal": [
@@ -53,11 +70,11 @@
       {
         "scope": "project",
         "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app",
-        "installPath": "/Users/joey/.claude/plugins/cache/claude-plugins-official/qodo/2.1.2",
-        "version": "2.1.2",
+        "installPath": "/Users/joey/.claude/plugins/cache/claude-plugins-official/qodo/2.3.0",
+        "version": "2.3.0",
         "installedAt": "2026-10-05T20:39:15.197Z",
-        "lastUpdated": "2026-10-16T06:30:08.239Z",
-        "gitCommitSha": "b8c21854199c538b1c35c981c12a93bab4839ef2"
+        "lastUpdated": "2026-11-13T16:28:00.349Z",
+        "gitCommitSha": "588e413a73b466ec4fe9cec79a34051d13f06ab3"
       }
     ],
     "ff@ff": [
@@ -476,6 +493,1294 @@
         "version": "0.7.13",
         "installedAt": "2026-10-19T21:08:16.319Z",
         "lastUpdated": "2026-10-19T21:08:16.319Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/determined-poincare-a5f0f0",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-20T10:04:26.244Z",
+        "lastUpdated": "2026-10-20T10:04:26.244Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/automated-importance-luna-0b4897",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-20T14:14:44.070Z",
+        "lastUpdated": "2026-10-20T14:14:44.070Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/magical-mirzakhani-47a474",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-20T14:21:17.345Z",
+        "lastUpdated": "2026-10-20T14:21:17.345Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/feat-pre-4571-live-text-choice-2e296f",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-20T15:04:52.289Z",
+        "lastUpdated": "2026-10-20T15:04:52.289Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/feat-pre-4571-streaming-credential-d6880b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-20T15:05:47.834Z",
+        "lastUpdated": "2026-10-20T15:05:47.834Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/focused-gauss-9f1b52",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-20T15:32:12.206Z",
+        "lastUpdated": "2026-10-20T15:32:12.206Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/wizardly-northcutt-e6770f",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-20T15:46:39.604Z",
+        "lastUpdated": "2026-10-20T15:46:39.604Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/eager-spence-18206e",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-20T21:15:05.681Z",
+        "lastUpdated": "2026-10-20T21:15:05.681Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/wizardly-hugle-c2e819",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T07:12:26.772Z",
+        "lastUpdated": "2026-10-21T07:12:26.772Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/clever-lamport-0196a9",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T07:22:14.834Z",
+        "lastUpdated": "2026-10-21T07:22:14.834Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/awesome-davinci-a6af37",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T07:47:19.303Z",
+        "lastUpdated": "2026-10-21T07:47:19.303Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/focused-matsumoto-0c1b4a",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T07:54:13.744Z",
+        "lastUpdated": "2026-10-21T07:54:13.744Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/eloquent-liskov-9a8172",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T11:13:13.191Z",
+        "lastUpdated": "2026-10-21T11:13:13.191Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/bold-nightingale-3ad450",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T11:28:29.864Z",
+        "lastUpdated": "2026-10-21T11:28:29.864Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/gong-batch-builder-fix-eb0c93",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T13:57:23.845Z",
+        "lastUpdated": "2026-10-21T13:57:23.845Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/mcp-oauth-same-domain-f4abf0",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T14:38:50.166Z",
+        "lastUpdated": "2026-10-21T14:38:50.166Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/batch-builder-turns-7535ce",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T14:51:59.357Z",
+        "lastUpdated": "2026-10-21T14:51:59.357Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/offline-capability-tests-aac4a3",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T14:52:28.575Z",
+        "lastUpdated": "2026-10-21T14:52:28.575Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/gracious-lewin-4a858a",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T15:56:55.584Z",
+        "lastUpdated": "2026-10-21T15:56:55.584Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/event-duration-gpt-6-luna",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T20:56:25.621Z",
+        "lastUpdated": "2026-10-21T20:56:25.621Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/custom-integration-transcript-import-spec-55b95a",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-21T21:57:11.692Z",
+        "lastUpdated": "2026-10-21T21:57:11.692Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/objective-goldstine-4a8452",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-22T06:59:29.434Z",
+        "lastUpdated": "2026-10-22T06:59:29.434Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/ctxdoc-switch",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-22T07:32:52.185Z",
+        "lastUpdated": "2026-10-22T07:32:52.185Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/ctxdoc-stuck-uploads",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-22T07:32:58.837Z",
+        "lastUpdated": "2026-10-22T07:32:58.837Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/cool-benz-c65544",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-22T10:28:45.734Z",
+        "lastUpdated": "2026-10-22T10:28:45.734Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/friendly-sinoussi-23b1af",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-22T11:36:36.183Z",
+        "lastUpdated": "2026-10-22T11:36:36.183Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/pre-4702-transcription-type-7cc27d",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-22T18:51:07.868Z",
+        "lastUpdated": "2026-10-22T18:51:07.868Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/charming-bohr-d55c6e",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-22T18:57:02.989Z",
+        "lastUpdated": "2026-10-22T18:57:02.989Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/ecstatic-gagarin-ae836b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-22T18:59:10.714Z",
+        "lastUpdated": "2026-10-22T18:59:10.714Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/adoring-banach-c26c99",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-23T09:28:39.976Z",
+        "lastUpdated": "2026-10-23T09:28:39.976Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/recursing-mendeleev-055fb9",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-23T11:48:14.918Z",
+        "lastUpdated": "2026-10-23T11:48:14.918Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/cool-elbakyan-552332",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-24T11:08:46.354Z",
+        "lastUpdated": "2026-10-24T11:08:46.354Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/hungry-goodall-3a1112",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-24T12:00:53.544Z",
+        "lastUpdated": "2026-10-24T12:00:53.544Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/amazing-bouman-1f447b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-24T14:24:36.047Z",
+        "lastUpdated": "2026-10-24T14:24:36.047Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/ci-collection-rename-spec-140cc4",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-24T17:22:12.581Z",
+        "lastUpdated": "2026-10-24T17:22:12.581Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/interesting-mccarthy-c85528",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-10-25T09:34:32.618Z",
+        "lastUpdated": "2026-10-25T09:34:32.618Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/modest-hawking-ffeece",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T08:17:08.907Z",
+        "lastUpdated": "2026-11-09T08:17:08.907Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/keen-blackburn-4705bf",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T08:17:15.285Z",
+        "lastUpdated": "2026-11-09T08:17:15.285Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/practical-mclean-98fbaa",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T08:17:25.719Z",
+        "lastUpdated": "2026-11-09T08:17:25.719Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/intelligent-galileo-1c45fb",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T09:05:42.133Z",
+        "lastUpdated": "2026-11-09T09:05:42.133Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/share-emails-reland-02d3c9",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T10:15:22.106Z",
+        "lastUpdated": "2026-11-09T10:15:22.106Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/xenodochial-albattani-2470b6",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T10:52:36.297Z",
+        "lastUpdated": "2026-11-09T10:52:36.297Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/signin-clarity-732120",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T14:30:53.237Z",
+        "lastUpdated": "2026-11-09T14:30:53.237Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/send-confirm-76488a",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T15:08:30.633Z",
+        "lastUpdated": "2026-11-09T15:08:30.633Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/write-rule-sources-2780e8",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T16:28:56.884Z",
+        "lastUpdated": "2026-11-09T16:28:56.884Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/peaceful-wozniak-ea274d",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-09T17:22:56.086Z",
+        "lastUpdated": "2026-11-09T17:22:56.086Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/sweet-elion-9f8fa7",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-10T13:21:01.658Z",
+        "lastUpdated": "2026-11-10T13:21:01.658Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/jovial-dewdney-9542ce",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-10T13:24:14.000Z",
+        "lastUpdated": "2026-11-10T13:24:14.000Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/laughing-dhawan-20dc88",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-10T14:25:15.344Z",
+        "lastUpdated": "2026-11-10T14:25:15.344Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/youthful-babbage-c5d898",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-10T16:19:46.893Z",
+        "lastUpdated": "2026-11-10T16:19:46.893Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/nostalgic-kilby-2b53e4",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-10T16:33:18.317Z",
+        "lastUpdated": "2026-11-10T16:33:18.317Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/great-shaw-687062",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-10T20:11:39.573Z",
+        "lastUpdated": "2026-11-10T20:11:39.573Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/bold-lumiere-b21af8",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-11T08:33:49.694Z",
+        "lastUpdated": "2026-11-11T08:33:49.694Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/fix-recent-deliveries-error-7e6627",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-11T09:18:48.974Z",
+        "lastUpdated": "2026-11-11T09:18:48.974Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/gifted-sammet-189173",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-11T11:33:52.655Z",
+        "lastUpdated": "2026-11-11T11:33:52.655Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/feat-pre-3286-write-item-ui-658150",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-11T12:28:39.279Z",
+        "lastUpdated": "2026-11-11T12:28:39.279Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/wa-s3-c",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T08:45:58.214Z",
+        "lastUpdated": "2026-11-12T08:45:58.214Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/test-custom-integration-linear-e2e-1b0113",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T09:09:34.398Z",
+        "lastUpdated": "2026-11-12T09:09:34.398Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/test-custom-integration-assignee-cases-1c9f5e",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T10:56:51.317Z",
+        "lastUpdated": "2026-11-12T10:56:51.317Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/mystifying-joliot-a7e7b1",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T11:02:03.852Z",
+        "lastUpdated": "2026-11-12T11:02:03.852Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/modest-ishizaka-00b430",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T11:16:14.215Z",
+        "lastUpdated": "2026-11-12T11:16:14.215Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/cranky-faraday-713b5b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T11:47:46.122Z",
+        "lastUpdated": "2026-11-12T11:47:46.122Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/goofy-perlman-9fcce6",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T12:39:00.351Z",
+        "lastUpdated": "2026-11-12T12:39:00.351Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/fix-linear-e2e-staging-a739c9",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T12:44:11.758Z",
+        "lastUpdated": "2026-11-12T12:44:11.758Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/spec-rules-as-flows-a-7a699f",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T14:27:02.513Z",
+        "lastUpdated": "2026-11-12T14:27:02.513Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/practical-aryabhata-e2af2c",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T14:43:46.116Z",
+        "lastUpdated": "2026-11-12T14:43:46.116Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/focused-easley-af71c0",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T14:47:57.230Z",
+        "lastUpdated": "2026-11-12T14:47:57.230Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/rule-assistant-images",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T16:45:35.156Z",
+        "lastUpdated": "2026-11-12T16:45:35.156Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/recursing-wilbur-a075b4",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T22:32:17.563Z",
+        "lastUpdated": "2026-11-12T22:32:17.563Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/hungry-rubin-ddd7e1",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-12T23:25:42.069Z",
+        "lastUpdated": "2026-11-12T23:25:42.069Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/funny-curran-5d4066",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-13T09:54:53.734Z",
+        "lastUpdated": "2026-11-13T09:54:53.734Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/awesome-khayyam-de66be",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-13T12:07:56.769Z",
+        "lastUpdated": "2026-11-13T12:07:56.769Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/wizardly-aryabhata-3e2ed1",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-13T12:27:48.612Z",
+        "lastUpdated": "2026-11-13T12:27:48.612Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/fix-import-mapped-input-types-ed3f51",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-13T13:37:32.490Z",
+        "lastUpdated": "2026-11-13T13:37:32.490Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/gifted-einstein-8e856b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-13T14:19:16.200Z",
+        "lastUpdated": "2026-11-13T14:19:16.200Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/jovial-joliot-cb94de",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-13T14:19:38.878Z",
+        "lastUpdated": "2026-11-13T14:19:38.878Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/zealous-mcnulty-64a53a",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-13T14:29:45.390Z",
+        "lastUpdated": "2026-11-13T14:29:45.390Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/affectionate-hamilton-576946",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-13T15:10:16.750Z",
+        "lastUpdated": "2026-11-13T15:10:16.750Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/cirf-e2-import-job-a-3a392f",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-14T08:32:33.659Z",
+        "lastUpdated": "2026-11-14T08:32:33.659Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/zen-borg-95c71a",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-14T10:19:12.328Z",
+        "lastUpdated": "2026-11-14T10:19:12.328Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/cirf-b4-connected-app-action-d84d43",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-14T10:19:55.840Z",
+        "lastUpdated": "2026-11-14T10:19:55.840Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/cirf-rs0-read-step-spec-c41511",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-14T10:41:15.441Z",
+        "lastUpdated": "2026-11-14T10:41:15.441Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/compassionate-grothendieck-1767b0",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-14T15:18:15.910Z",
+        "lastUpdated": "2026-11-14T15:18:15.910Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/feat-pre-5504-fyxer-source-spec-f41970",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-14T15:29:51.552Z",
+        "lastUpdated": "2026-11-14T15:29:51.552Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/sharp-mcclintock-1b4864",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-15T09:17:42.512Z",
+        "lastUpdated": "2026-11-15T09:17:42.512Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/ecstatic-lovelace-6ad5a5",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-15T14:43:02.604Z",
+        "lastUpdated": "2026-11-15T14:43:02.604Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/dreamy-cori-20178b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-15T18:03:14.687Z",
+        "lastUpdated": "2026-11-15T18:03:14.687Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/eager-panini-c4447b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-15T18:19:01.710Z",
+        "lastUpdated": "2026-11-15T18:19:01.710Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/dreamy-wright-de7b4a",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-15T18:41:35.417Z",
+        "lastUpdated": "2026-11-15T18:41:35.417Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/youthful-khorana-bdfee4",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T07:22:00.440Z",
+        "lastUpdated": "2026-11-16T07:22:00.440Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/feat-pre-5505-fyxer-source-aac138",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T08:34:27.693Z",
+        "lastUpdated": "2026-11-16T08:34:27.693Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/zealous-thompson-c08227",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T09:09:36.941Z",
+        "lastUpdated": "2026-11-16T09:09:36.941Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/blissful-leakey-915777",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T10:33:49.217Z",
+        "lastUpdated": "2026-11-16T10:33:49.217Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/feat-pre-5506-fyxer-items-d38316",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T11:15:36.241Z",
+        "lastUpdated": "2026-11-16T11:15:36.241Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/musing-moore-a18778",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T13:33:09.647Z",
+        "lastUpdated": "2026-11-16T13:33:09.647Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/musing-elbakyan-85a979",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T13:54:31.935Z",
+        "lastUpdated": "2026-11-16T13:54:31.935Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/peaceful-golick-bec404",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T15:20:54.539Z",
+        "lastUpdated": "2026-11-16T15:20:54.539Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/unruffled-goldstine-d00911",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T16:16:40.347Z",
+        "lastUpdated": "2026-11-16T16:16:40.347Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/kind-satoshi-a76e84",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T18:09:54.509Z",
+        "lastUpdated": "2026-11-16T18:09:54.509Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/affectionate-blackwell-19d810",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T18:12:39.362Z",
+        "lastUpdated": "2026-11-16T18:12:39.362Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/agitated-chebyshev-1659f1",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T18:59:44.297Z",
+        "lastUpdated": "2026-11-16T18:59:44.297Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/busy-elbakyan-cbe305",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-16T21:56:04.874Z",
+        "lastUpdated": "2026-11-16T21:56:04.874Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/brave-engelbart-cca01b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-17T07:34:08.886Z",
+        "lastUpdated": "2026-11-17T07:34:08.886Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/festive-pare-bf988e",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-17T10:20:35.184Z",
+        "lastUpdated": "2026-11-17T10:20:35.184Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/serene-chandrasekhar-93dd71",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-17T10:30:52.534Z",
+        "lastUpdated": "2026-11-17T10:30:52.534Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/laughing-khayyam-75184b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-17T13:19:47.224Z",
+        "lastUpdated": "2026-11-17T13:19:47.224Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/nostalgic-franklin-dd2b56",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-17T13:37:13.837Z",
+        "lastUpdated": "2026-11-17T13:37:13.837Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/fervent-wing-7219b6",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-17T14:33:15.951Z",
+        "lastUpdated": "2026-11-17T14:33:15.951Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/pensive-wiles-687ddc",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-17T17:11:27.257Z",
+        "lastUpdated": "2026-11-17T17:11:27.257Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/ecstatic-blackburn-1ea897",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-17T17:31:17.111Z",
+        "lastUpdated": "2026-11-17T17:31:17.111Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/feat-record-flow-test-code-96f4a5",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-17T18:01:08.893Z",
+        "lastUpdated": "2026-11-17T18:01:08.893Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/zen-taussig-98dcea",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-18T08:35:01.937Z",
+        "lastUpdated": "2026-11-18T08:35:01.937Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/integration-adapter-design-790d59",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-18T09:21:37.690Z",
+        "lastUpdated": "2026-11-18T09:21:37.690Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/happy-newton-b86207",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-18T09:22:06.318Z",
+        "lastUpdated": "2026-11-18T09:22:06.318Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/kind-hypatia-c64973",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-18T09:50:52.270Z",
+        "lastUpdated": "2026-11-18T09:50:52.270Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/laughing-hellman-d35b21",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-18T13:30:02.758Z",
+        "lastUpdated": "2026-11-18T13:30:02.758Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/loving-shannon-e176b8",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-18T14:04:49.129Z",
+        "lastUpdated": "2026-11-18T14:04:49.129Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/laughing-goldwasser-7716d2",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-18T15:20:45.042Z",
+        "lastUpdated": "2026-11-18T15:20:45.042Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/spec-enable-clone-flow-tools-33d85b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-19T11:34:02.357Z",
+        "lastUpdated": "2026-11-19T11:34:02.357Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/brave-maxwell-a6dbe1",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-19T14:14:50.072Z",
+        "lastUpdated": "2026-11-19T14:14:50.072Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/pre-5905-chat-my-tasks-b107f6",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-20T11:58:40.944Z",
+        "lastUpdated": "2026-11-20T11:58:40.944Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/builder-describe-step-6513ae",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-20T14:48:32.972Z",
+        "lastUpdated": "2026-11-20T14:48:32.972Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/loving-swanson-b47c9a",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:18:24.247Z",
+        "lastUpdated": "2026-11-23T08:18:24.247Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/zen-mclean-c06a4b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:18:25.383Z",
+        "lastUpdated": "2026-11-23T08:18:25.383Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/upbeat-boyd-4df73d",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:18:25.418Z",
+        "lastUpdated": "2026-11-23T08:18:25.418Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/focused-almeida-bdfe4e",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:18:28.844Z",
+        "lastUpdated": "2026-11-23T08:18:28.844Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/elastic-neumann-fe4efb",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:18:33.076Z",
+        "lastUpdated": "2026-11-23T08:18:33.076Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/relaxed-tu-e29620",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:19:26.673Z",
+        "lastUpdated": "2026-11-23T08:19:26.673Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/dreamy-lichterman-74369b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:19:26.728Z",
+        "lastUpdated": "2026-11-23T08:19:26.728Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/goofy-goodall-fed12a",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:19:29.842Z",
+        "lastUpdated": "2026-11-23T08:19:29.842Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/exciting-nobel-2743b3",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:19:32.034Z",
+        "lastUpdated": "2026-11-23T08:19:32.034Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/jovial-archimedes-42fa1b",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:19:45.083Z",
+        "lastUpdated": "2026-11-23T08:19:45.083Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/friendly-napier-e9081f",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:19:47.881Z",
+        "lastUpdated": "2026-11-23T08:19:47.881Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/objective-meninsky-7e8741",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:31:55.122Z",
+        "lastUpdated": "2026-11-23T08:31:55.122Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/gallant-turing-0c0ac8",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:31:59.944Z",
+        "lastUpdated": "2026-11-23T08:31:59.944Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/trusting-satoshi-ba0091",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T08:33:33.807Z",
+        "lastUpdated": "2026-11-23T08:33:33.807Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/focused-stonebraker-9eec85",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-23T09:43:33.329Z",
+        "lastUpdated": "2026-11-23T09:43:33.329Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/flex-incremental-tier-tag-61cf18",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-24T08:48:21.223Z",
+        "lastUpdated": "2026-11-24T08:48:21.223Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/stoic-kare-e68a87",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-24T14:22:02.641Z",
+        "lastUpdated": "2026-11-24T14:22:02.641Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/feat-pre-5907-flows-space-link-targets-spec-24d2e2",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-24T17:28:02.676Z",
+        "lastUpdated": "2026-11-24T17:28:02.676Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/feat-pre-5908-flows-precall-slack-nudge-spec-bfd83c",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-24T17:28:06.393Z",
+        "lastUpdated": "2026-11-24T17:28:06.393Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/chat-flex-capability-cb3b9c",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-25T17:55:57.898Z",
+        "lastUpdated": "2026-11-25T17:55:57.898Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/wizardly-pike-3aff56",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T08:43:04.679Z",
+        "lastUpdated": "2026-11-26T08:43:04.679Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/happy-robinson-ef2d6c",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T09:33:23.627Z",
+        "lastUpdated": "2026-11-26T09:33:23.627Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/flex-documents-desktop-63f2f7",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T10:00:42.605Z",
+        "lastUpdated": "2026-11-26T10:00:42.605Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/flex-context-items-583d20",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T10:00:47.653Z",
+        "lastUpdated": "2026-11-26T10:00:47.653Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/flex-spaces-industry-044a83",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T10:00:47.946Z",
+        "lastUpdated": "2026-11-26T10:00:47.946Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/flex-call-recordings-eaaffa",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T10:00:53.325Z",
+        "lastUpdated": "2026-11-26T10:00:53.325Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/flex-persona-ai-sdk-dc0b70",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T10:01:08.591Z",
+        "lastUpdated": "2026-11-26T10:01:08.591Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/youthful-allen-a2ffea",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T12:33:05.881Z",
+        "lastUpdated": "2026-11-26T12:33:05.881Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/precall-slack-nudge-fixes-3c978c",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T13:14:10.943Z",
+        "lastUpdated": "2026-11-26T13:14:10.943Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/xenodochial-gauss-a898eb",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T13:17:19.452Z",
+        "lastUpdated": "2026-11-26T13:17:19.452Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/practical-jennings-ee15df",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T13:22:05.665Z",
+        "lastUpdated": "2026-11-26T13:22:05.665Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/unruffled-torvalds-fbec3c",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T15:57:49.833Z",
+        "lastUpdated": "2026-11-26T15:57:49.833Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/remove-radar-flex-flag-5824bd",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T16:10:50.838Z",
+        "lastUpdated": "2026-11-26T16:10:50.838Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/sad-benz-d36bc0",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-26T16:33:47.693Z",
+        "lastUpdated": "2026-11-26T16:33:47.693Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/cranky-wu-eb65f3",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-27T10:31:08.009Z",
+        "lastUpdated": "2026-11-27T10:31:08.009Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/nostalgic-benz-11c036",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-27T10:36:37.801Z",
+        "lastUpdated": "2026-11-27T10:36:37.801Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/sweet-turing-df6ae2",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-27T11:46:45.445Z",
+        "lastUpdated": "2026-11-27T11:46:45.445Z"
+      },
+      {
+        "scope": "local",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/heuristic-driscoll-434b1c",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-27T11:46:45.618Z",
+        "lastUpdated": "2026-11-27T11:46:45.618Z"
+      },
+      {
+        "scope": "local",
+        "installPath": "/Users/joey/.claude/plugins/cache/ff/ff/0.7.13",
+        "version": "0.7.13",
+        "installedAt": "2026-11-28T09:28:55.709Z",
+        "lastUpdated": "2026-11-28T09:28:55.709Z",
+        "projectPath": "/Users/joey/FyxerGh/fyxer-web-app-trees/fyxer-web-app/.claude/worktrees/frosty-poincare-de476a"
       }
     ],
     "podium-reporter@eengelking-marketplace": [
@@ -495,6 +1800,14 @@
         "version": "0.1.0",
         "installedAt": "2026-10-19T06:09:14.287Z",
         "lastUpdated": "2026-10-19T06:09:14.287Z"
+      },
+      {
+        "scope": "project",
+        "projectPath": "/Users/joey",
+        "installPath": "/Users/joey/.claude/plugins/cache/joey-mods/tool-skins/0.1.0",
+        "version": "0.1.0",
+        "installedAt": "2026-11-11T09:46:55.420Z",
+        "lastUpdated": "2026-11-11T09:46:55.420Z"
       }
     ],
     "savvy-progress@joey-savvy": [
@@ -504,6 +1817,14 @@
         "version": "0.1.0",
         "installedAt": "2026-10-19T06:29:51.082Z",
         "lastUpdated": "2026-10-19T06:29:51.082Z"
+      },
+      {
+        "scope": "project",
+        "projectPath": "/Users/joey",
+        "installPath": "/Users/joey/.claude/plugins/cache/joey-savvy/savvy-progress/0.1.0",
+        "version": "0.1.0",
+        "installedAt": "2026-11-11T09:46:55.420Z",
+        "lastUpdated": "2026-11-11T09:46:55.420Z"
       }
     ]
   }

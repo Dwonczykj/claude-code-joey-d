@@ -17,6 +17,7 @@ Map what the user said to a channel below, then use the ID with the Slack tools.
 | gang-context-q426 | C0C6ER95L64 | "context gang", "gang context" |
 | preview-deployment-notifications | C0BLKTLQKGS | "preview deployments" |
 | product-design | C0C5WC70UNA | "product design", "design channel" |
+| custom-integrations | C0CBRHT9EBW | "custom integrations", "integrations channel" |
 
 ## Channel purposes
 
