@@ -1,0 +1,5 @@
+{
+  "name": "coding-gym",
+  "version": "0.1.0",
+  "description": "A timed coding challenge in your editor while Claude works, scored by hidden tests plus an LLM judge, with a tiered rating chart."
+}
