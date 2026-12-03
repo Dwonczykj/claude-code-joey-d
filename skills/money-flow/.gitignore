@@ -1,0 +1,8 @@
+# Personal finance data: bank exports, balances, screenshots, built pages
+private/
+*.xlsx
+*.csv
+*.webp
+*.png
+*.jpg
+money-flow.html

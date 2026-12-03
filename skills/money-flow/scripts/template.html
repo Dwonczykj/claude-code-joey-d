@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Flow</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{
+  color-scheme:light;
+  --surface-0:#f4f3f0; --surface-1:#fcfcfb; --border:#e3e2dd; --grid:#ecebe7;
+  --text-primary:#0b0b0b; --text-secondary:#52514e; --text-muted:#7a7974;
+  --accent:#2a78d6; --gap:rgba(120,118,110,.12);
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#6250d6; --s8:#e34948;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --surface-0:#121211; --surface-1:#1a1a19; --border:#2e2e2c; --grid:#262624;
+    --text-primary:#f0efec; --text-secondary:#c3c2b7; --text-muted:#8d8c84;
+    --accent:#3987e5; --gap:rgba(200,198,190,.10);
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#0ca30c; --s7:#9085e9; --s8:#e66767;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --surface-0:#121211; --surface-1:#1a1a19; --border:#2e2e2c; --grid:#262624;
+  --text-primary:#f0efec; --text-secondary:#c3c2b7; --text-muted:#8d8c84;
+  --accent:#3987e5; --gap:rgba(200,198,190,.10);
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#0ca30c; --s7:#9085e9; --s8:#e66767;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface-0);color:var(--text-primary);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--text-secondary);margin:0 0 20px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:16px}
+.group{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.group>span{color:var(--text-muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+button,select,input[type=month]{font:inherit;color:var(--text-primary);background:var(--surface-1);border:1px solid var(--border);border-radius:6px;padding:4px 10px;cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+label.chk{display:flex;gap:6px;align-items:center;color:var(--text-secondary);cursor:pointer}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.tile .k{color:var(--text-muted);font-size:12px}
+.tile .v{font-size:24px;font-weight:600;margin-top:2px}
+.tile .n{color:var(--text-secondary);font-size:12px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:16px}
+.card h2{font-size:16px;margin:0 0 2px}
+.card p.d{color:var(--text-secondary);margin:0 0 10px;font-size:13px}
+.box{position:relative;height:320px}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chip{display:flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);font-size:13px}
+.chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.chip[aria-pressed=false]{opacity:.45}
+.chip[aria-pressed=false] i{background:transparent!important;outline:2px solid var(--text-muted);outline-offset:-2px}
+.chip[aria-pressed=true]{background:var(--surface-1);color:var(--text-primary);border-color:var(--border)}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--text-secondary)}
+.tbl{overflow:auto;max-height:360px;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:12px;font-variant-numeric:tabular-nums}
+th,td{padding:4px 8px;text-align:right;border-bottom:1px solid var(--grid);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{position:sticky;top:0;background:var(--surface-1);color:var(--text-secondary);font-weight:600}
+.notes{color:var(--text-secondary);font-size:13px}
+.notes li{margin-bottom:4px}
+.swatch-gap{display:inline-block;width:14px;height:10px;background:var(--gap);border:1px solid var(--border);vertical-align:middle}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Money flow</h1>
+  <p class="sub">Is your wealth going up or down? Built from your bank export, by month. Money moved between your own accounts is left out.</p>
+
+  <div class="controls" role="group" aria-label="Filters">
+    <div class="group"><span>Range</span>
+      <button data-r="12">12m</button><button data-r="36">3y</button><button data-r="60">5y</button><button data-r="all">All</button>
+      <input type="month" id="from" aria-label="From month"> <input type="month" id="to" aria-label="To month">
+    </div>
+    <div class="group"><span>Smooth</span>
+      <select id="smooth" aria-label="Smoothing"><option value="1">Monthly</option><option value="3" selected>3-month average</option><option value="12">12-month average</option></select>
+    </div>
+    <div class="group">
+      <label class="chk"><input type="checkbox" id="oneoff">One-off income (family, estate)</label>
+      <label class="chk"><input type="checkbox" id="prop">{{prop_label}}</label>
+      <label class="chk"><input type="checkbox" id="invspent">Count investing as spending</label>
+    </div>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="card">
+    <h2>Net wealth: cash and investments</h2>
+    <p class="d">Starts from your balances on {{balances_date}} and works back month by month using your personal bank flows (property buys and sales included, group 1 account left out). Today's figure is exact; the further back, the rougher it gets, since interest, market gains and accounts missing from the export are not in the flows. {{wealth_missing}}</p>
+    <p class="d">{{gap_note}}
+      <label class="chk">£ <input type="number" id="pay2224" min="0" step="100" style="width:90px" aria-label="Monthly take-home pay missing from the export"> a month</label></p>
+    <div class="box"><canvas id="c0" role="img" aria-label="Net wealth in cash and investments over time"></canvas></div>
+    <details><summary>Balances used ({{balances_date}})</summary><div class="tbl" id="bal"></div></details>
+  </div>
+
+  <div class="card">
+    <h2>Running total: money kept</h2>
+    <p class="d">Income minus spending, added up from the start of the range. Rising means you kept money; falling means you spent more than came in. The second line is how much of it went into investments ({{invest_names}}), at cost. <span class="swatch-gap"></span> marks months with missing bank data.</p>
+    <div class="box"><canvas id="c1" role="img" aria-label="Cumulative money kept and money invested over time"></canvas></div>
+  </div>
+
+  <div class="card">
+    <h2>Spending by type, per month</h2>
+    <p class="d">Click a type to hide or show it.</p>
+    <div class="legend" id="legend2"></div>
+    <div class="box"><canvas id="c2" role="img" aria-label="Monthly spending by type"></canvas></div>
+    <details><summary>Show as a table</summary><div class="tbl" id="tbl"></div></details>
+  </div>
+
+  <div class="card">
+    <h2>Each month: income less spending</h2>
+    <p class="d">Bars are income minus everyday spending, with card repayments and moves between your own accounts taken out. Red bars mean more went out than came in. The purple line is what you moved into savings and investments that month ({{invest_names}}). When the bar sits above the line, you saved and invested out of income; when it sits below, the investing came out of cash you already had.</p>
+    <label class="chk" style="margin-bottom:8px"><input type="checkbox" id="prop2">Count {{prop_label_short}} as spending</label>
+    <p class="d" id="zHint">Click a bar to zoom into that month, day by day.</p>
+    <button id="zoomBack" hidden>&larr; All months</button>
+    <div class="box"><canvas id="c4" role="img" aria-label="Money kept or lost each month"></canvas></div>
+    <div class="tbl" id="ztbl"></div>
+  </div>
+
+  <div class="card">
+    <h2>Who "payments to people" go to</h2>
+    <p class="d">Everyone paid by bank transfer or card in the "General" group, over the range picked above, biggest first.</p>
+    <div class="tbl" id="ppl"></div>
+  </div>
+
+  <div class="card">
+    <h2>Income and spending, per month</h2>
+    <p class="d">When the orange line sits above the blue one, you are spending more than you earn.</p>
+    <div class="box"><canvas id="c3" role="img" aria-label="Monthly income and total spending"></canvas></div>
+  </div>
+
+  <div class="card">
+    <h2>{{group1_title}}, kept or lost each month</h2>
+    <p class="d" id="coSum">Kept out of every chart above. Rent from the company flat comes in; agent fees, repairs and other company costs go out.</p>
+    <div class="box"><canvas id="c5" role="img" aria-label="Company account money kept or lost each month"></canvas></div>
+  </div>
+
+  <div class="card">
+    <h2>{{group2_title}}, kept or lost each month</h2>
+    <p class="d" id="saSum">Kept out of the personal charts above.</p>
+    <div class="box"><canvas id="c6" role="img" aria-label="{{group2_title}} money kept or lost each month"></canvas></div>
+  </div>
+
+  <div class="card notes">
+    <h2>What this can and cannot show</h2>
+    <ul>
+{{notes_html}}
+    </ul>
+  </div>
+</div>
+
+<script>
+const DATA = __DATA__;
+const EXP = ['Housing & bills','Food & drink','Transport','Shopping & subs','Health & fitness','Leisure & holidays','Payments to people','Other spending'];
+const INC = ['Pay & work','Rent','One-off income'];
+const CFG = __CFG__;
+const GAP = CFG.gap; // months with an account missing from the export
+const M = DATA.months, idx = Object.fromEntries(M.map((m,i)=>[m,i]));
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fmt = v => (v<0?'-':'')+'£'+Math.abs(Math.round(v)).toLocaleString('en-GB');
+const fmtK = v => Math.abs(v)>=1000 ? (v<0?'-':'')+'£'+(Math.abs(v)/1000).toFixed(Math.abs(v)>=100000?0:1)+'k' : fmt(v);
+
+const st = { from:CFG.defaultFrom, to:CFG.lastMonth, smooth:3, oneoff:false, prop:false, co:true, invspent:false, hidden:new Set() };
+try{ Object.assign(st, JSON.parse(localStorage.getItem('mf')||'{}')); st.hidden=new Set(st.hidden||[]); }catch(e){ st.hidden=new Set(); }
+const save=()=>{ try{ localStorage.setItem('mf', JSON.stringify({...st, hidden:[...st.hidden]})); }catch(e){} };
+
+function monthly(){
+  const z=()=>new Array(M.length).fill(0), b={};
+  [...EXP,...INC,'Investments','Property'].forEach(k=>b[k]=z());
+  for(const [m,k,co,v] of DATA.rows){ if(co) continue; // group 1 and 2 accounts have their own charts
+ const i=idx[m]; if(i===undefined) continue; b[k][i]+=v; }
+  const exp = {}; EXP.forEach(k=> exp[k]=b[k].map(v=>-v));
+  const income = M.map((_,i)=> b['Pay & work'][i]+b['Rent'][i]+(st.oneoff?b['One-off income'][i]:0));
+  const invested = b['Investments'].map(v=>-v);
+  const prop = b['Property'].map(v=>-v);
+  const spend = M.map((_,i)=> EXP.reduce((s,k)=>s+exp[k][i],0) + (st.prop?prop[i]:0) + (st.invspent?invested[i]:0));
+  return {exp,income,invested,spend};
+}
+// Balances come from private/balances.json (read off app screenshots).
+const BAL = CFG.balances;
+const BAL_TOTAL = BAL.reduce((s,[,v])=>s+v,0);
+// Back-cast: wealth before a month = wealth after it minus that month's personal net flow. Investments are transfers, so skipped.
+function wealth(){
+  const net=new Array(M.length).fill(0);
+  for(const [m,k,co,v] of DATA.rows){ if(co===1||k==='Investments') continue; const i=idx[m]; if(i!==undefined) net[i]+=v; }
+  // Gap months: use the average of the 6 months before.
+  const g0=idx[GAP[0]], g1=idx[GAP[1]], avg=net.slice(g0-6,g0).reduce((s,v)=>s+v,0)/6;
+  for(let i=g0;i<=g1;i++) net[i]=avg;
+  // Salary missing from the export (CFG.payGap).
+  if(CFG.payGap) for(let i=idx[CFG.payGap[0]];i<=idx[CFG.payGap[1]];i++) net[i]+=st.pay2224||0;
+  const out=new Array(M.length); let W=BAL_TOTAL;
+  for(let i=M.length-1;i>=0;i--){ out[i]=W; W-=net[i]; }
+  return out;
+}
+const smooth = (a,n)=> n<=1 ? a.slice() : a.map((_,i)=>{ let s=0,c=0; for(let j=Math.max(0,i-n+1);j<=i;j++){s+=a[j];c++;} return s/c; });
+
+const crosshair = { id:'crosshair', afterDraw(c){ const a=c.tooltip&&c.tooltip.getActiveElements(); if(!a||!a.length) return; const x=a[0].element.x, {top,bottom}=c.chartArea, g=c.ctx; g.save(); g.strokeStyle=css('--text-muted'); g.lineWidth=1; g.setLineDash([3,3]); g.beginPath(); g.moveTo(x,top); g.lineTo(x,bottom); g.stroke(); g.restore(); } };
+const gapBand = { id:'gapBand', beforeDatasetsDraw(c){ const L=c.data.labels, a=L.indexOf(GAP[0]), b=L.indexOf(GAP[1]); const lo = a>=0?a:(L[0]>GAP[0]&&L[0]<=GAP[1]?0:-1), hi = b>=0?b:(L[L.length-1]>=GAP[0]&&L[L.length-1]<GAP[1]?L.length-1:-1); if(lo<0||hi<0) return; const xs=c.scales.x, x0=xs.getPixelForValue(lo)-3, x1=xs.getPixelForValue(hi)+3, {top,bottom}=c.chartArea, g=c.ctx; g.save(); g.fillStyle=css('--gap'); g.fillRect(x0,top,x1-x0,bottom-top); g.restore(); } };
+const endLabels = { id:'endLabels', afterDatasetsDraw(c){ if(!c.options.plugins.endLabels) return; const g=c.ctx; g.save(); g.font='600 12px system-ui,sans-serif'; g.fillStyle=css('--text-primary'); g.textBaseline='middle'; c.data.datasets.forEach((d,i)=>{ const meta=c.getDatasetMeta(i); if(meta.hidden) return; const p=meta.data[meta.data.length-1]; if(!p) return; g.fillText(d.label+'  '+fmtK(d.data[d.data.length-1]), Math.min(p.x+8, c.width-160), p.y+(i?12:-12)); }); g.restore(); } };
+
+const charts={};
+function base(stacked){
+  return { responsive:true, maintainAspectRatio:false, animation:false, interaction:{mode:'index',intersect:false},
+    layout:{padding:{right:150}},
+    plugins:{ legend:{display:false}, tooltip:{ backgroundColor:css('--surface-1'), titleColor:css('--text-primary'), bodyColor:css('--text-secondary'), borderColor:css('--border'), borderWidth:1, padding:10, usePointStyle:true, boxWidth:8, boxHeight:8,
+      itemSort:(a,b)=>b.raw-a.raw, callbacks:{ label:i=>' '+i.dataset.label+': '+fmt(i.raw) } } },
+    scales:{ x:{ grid:{display:false}, border:{color:css('--border')}, ticks:{color:css('--text-muted'), maxTicksLimit:10, maxRotation:0} },
+             y:{ grid:{color:css('--grid')}, border:{display:false}, ticks:{color:css('--text-muted'), callback:v=>fmtK(v)} } },
+    elements:{ line:{borderWidth:2, tension:.25}, point:{radius:0, hoverRadius:5, hitRadius:8, hoverBorderWidth:2, hoverBorderColor:css('--surface-1')} } };
+}
+function mk(id, cfg){ if(charts[id]) charts[id].destroy(); charts[id]=new Chart(document.getElementById(id), cfg); }
+
+function render(){
+  const a=idx[st.from]??0, b=idx[st.to]??M.length-1, lo=Math.min(a,b), hi=Math.max(a,b);
+  const labels=M.slice(lo,hi+1);
+  const d=monthly(), n=st.smooth, cut=x=>x.slice(lo,hi+1);
+  const net=d.income.map((v,i)=>v-d.spend[i]);
+  let run=0, cum=cut(net).map(v=>run+=v); run=0; const cumInv=cut(d.invested).map(v=>run+=v);
+  const months=labels.length, sum=x=>cut(x).reduce((s,v)=>s+v,0);
+  const inc=sum(d.income), sp=sum(d.spend), inv=sum(d.invested), kept=inc-sp;
+  const w=wealth(), wc=cut(w), wChange=wc[wc.length-1]-wc[0];
+  const c0=base(); c0.plugins.endLabels=true;
+  mk('c0',{type:'line',data:{labels,datasets:[{label:'Net wealth',data:wc,borderColor:css('--s1'),backgroundColor:css('--s1'),pointBackgroundColor:css('--s1')}]},options:c0,plugins:[crosshair,gapBand,endLabels]});
+  document.getElementById('bal').innerHTML=`<table><thead><tr><th>Account</th><th>Balance</th></tr></thead><tbody>${BAL.map(([k,v])=>`<tr><td>${k}</td><td>${fmt(v)}</td></tr>`).join('')}<tr><th>Total</th><th>${fmt(BAL_TOTAL)}</th></tr></tbody></table>`;
+
+  document.getElementById('tiles').innerHTML=[
+    ['Cash and investments today', fmt(BAL_TOTAL), (wChange>=0?'Up ':'Down ')+fmt(Math.abs(wChange))+' over this range'],
+    ['Money kept in range', fmt(kept), kept>=0?'Going up: more came in than went out':'Going down: more went out than came in'],
+    ['Average income a month', fmt(inc/months), months+' months'],
+    ['Average spending a month', fmt(sp/months), st.prop?'includes property':'excludes property'],
+    ['Put into investments', fmt(inv), 'at cost, net of withdrawals']
+  ].map(([k,v,nn])=>`<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="n">${nn}</div></div>`).join('');
+
+  const c1=base(); c1.plugins.endLabels=true;
+  mk('c1',{type:'line',data:{labels,datasets:[
+    {label:'Money kept',data:cum,borderColor:css('--s1'),backgroundColor:css('--s1'),pointBackgroundColor:css('--s1')},
+    {label:'Invested',data:cumInv,borderColor:css('--s2'),backgroundColor:css('--s2'),pointBackgroundColor:css('--s2')}
+  ]},options:c1,plugins:[crosshair,gapBand,endLabels]});
+
+  const c2=base(); c2.layout.padding.right=8;
+  mk('c2',{type:'line',data:{labels,datasets:EXP.map((k,i)=>({label:k,data:cut(smooth(d.exp[k],n)),hidden:st.hidden.has(k),borderColor:css('--s'+(i+1)),backgroundColor:css('--s'+(i+1)),pointBackgroundColor:css('--s'+(i+1))}))},options:c2,plugins:[crosshair,gapBand]});
+  document.getElementById('legend2').innerHTML=EXP.map((k,i)=>`<button class="chip" data-k="${k}" aria-pressed="${!st.hidden.has(k)}"><i style="background:var(--s${i+1})"></i>${k}</button>`).join('');
+
+  const c4=base(); c4.layout.padding.right=8; c4.plugins.tooltip.itemSort=undefined;
+  c4.plugins.tooltip.callbacks.label=i=>i.dataset.type==='line'?' Into savings and investments: '+fmt(i.raw):' '+(i.raw<0?'Lost ':'Kept ')+fmt(Math.abs(i.raw));
+  let L4=labels, nc=cut(net), inv4=cut(d.invested), day=null;
+  if(st.zoom && idx[st.zoom]!==undefined){
+    // Day view: same rules as the monthly bars, one bar per day.
+    const [y,mo]=st.zoom.split('-').map(Number), nd=new Date(y,mo,0).getDate();
+    L4=Array.from({length:nd},(_,i)=>String(i+1)); nc=new Array(nd).fill(0); inv4=new Array(nd).fill(0); day=L4.map(()=>[]);
+    const counts=b=> b==='Investments'?st.invspent : b==='Property'?st.prop : b==='One-off income'?st.oneoff : true;
+    for(const [dt,n,b,v] of DATA.tx){ if(!dt.startsWith(st.zoom)||!b) continue; const i=+dt.slice(8,10)-1;
+      if(b==='Investments') inv4[i]-=v; if(!counts(b)) continue; nc[i]+=v; day[i].push([n,v,b]); }
+    c4.plugins.tooltip.callbacks.afterBody=it=>{ const x=day[it[0].dataIndex]; if(!x.length) return []; const s=[...x].sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])); return ['',...s.slice(0,10).map(([n,v])=>(v>0?'+':'-')+fmt(Math.abs(v))+'  '+n),...(s.length>10?['+'+(s.length-10)+' more']:[])]; };
+    const all=day.flatMap((x,i)=>x.map(([n,v,b])=>[i+1,n,b,v])).sort((a,b)=>a[3]-b[3]);
+    document.getElementById('ztbl').innerHTML=`<table><thead><tr><th>Day</th><th>Who</th><th>Type</th><th>Amount</th></tr></thead><tbody>${all.map(([dd,n,b,v])=>`<tr><td>${dd}</td><td>${n}</td><td>${b}</td><td>${fmt(v)}</td></tr>`).join('')}<tr><th colspan="3">Net for ${st.zoom}</th><th>${fmt(all.reduce((s,r)=>s+r[3],0))}</th></tr></tbody></table>`;
+  } else document.getElementById('ztbl').innerHTML='';
+  document.getElementById('zoomBack').hidden=!day;
+  document.getElementById('zHint').textContent= day ? `Zoomed into ${st.zoom}. Hover a day to see who was paid; the full list is below.` : 'Click a bar to zoom into that month, day by day.';
+  c4.onClick=(e,el)=>{ if(day||!el.length) return; st.zoom=labels[el[0].index]; setTimeout(render); }; // defer: render destroys this chart
+  mk('c4',{type:'bar',data:{labels:L4,datasets:[{type:'line',label:'Into savings and investments',data:inv4,borderColor:css('--s7'),backgroundColor:css('--s7'),pointBackgroundColor:css('--s7'),order:0,tension:0},{label:'Kept or lost',order:1,data:nc,backgroundColor:nc.map(v=>v<0?css('--s8'):css('--s1')),borderRadius:2,borderSkipped:false,categoryPercentage:.9,barPercentage:.9}]},options:c4,plugins:day?[crosshair]:[crosshair,gapBand]});
+
+  const pm={}; for(const [m,n,co,v] of DATA.people){ if(co) continue; const i=idx[m]; if(i===undefined||i<lo||i>hi) continue; const p=pm[n]||(pm[n]={t:0,c:0,last:m}); p.t-=v; p.c++; if(m>p.last) p.last=m; }
+  const pl=Object.entries(pm).filter(([,p])=>p.t>0).sort((a,b)=>b[1].t-a[1].t), ptot=pl.reduce((s,[,p])=>s+p.t,0);
+  document.getElementById('ppl').innerHTML=`<table><thead><tr><th>Paid to</th><th>Total</th><th>Months paid</th><th>Last paid</th><th>Share</th></tr></thead><tbody>${pl.slice(0,40).map(([n,p])=>`<tr><td>${n}</td><td>${fmt(p.t)}</td><td>${p.c}</td><td>${p.last}</td><td>${(100*p.t/ptot).toFixed(0)}%</td></tr>`).join('')}<tr><th>All ${pl.length} payees</th><th>${fmt(ptot)}</th><th></th><th></th><th></th></tr></tbody></table>`;
+
+  const cin=new Array(M.length).fill(0), cout=new Array(M.length).fill(0);
+  for(const [m,k,co,v] of DATA.rows){ if(co!==1) continue; const i=idx[m]; if(i===undefined) continue; (v>0?cin:cout)[i]+=v; }
+  const cn=cut(cin.map((v,i)=>v+cout[i])), ci=cut(cin).reduce((s,v)=>s+v,0), cx=cut(cout).reduce((s,v)=>s+v,0);
+  document.getElementById('coSum').textContent=`Kept out of every chart above. Over this range: ${fmt(ci)} in, ${fmt(-cx)} out, ${fmt(ci+cx)} net. Rent from the company flat comes in; agent fees, repairs and other company costs go out.`;
+  const c5=base(); c5.layout.padding.right=8; c5.plugins.tooltip.itemSort=undefined;
+  c5.plugins.tooltip.callbacks.label=i=>' '+(i.raw<0?'Lost ':'Kept ')+fmt(Math.abs(i.raw));
+  mk('c5',{type:'bar',data:{labels,datasets:[{label:'Company kept or lost',data:cn,backgroundColor:cn.map(v=>v<0?css('--s8'):css('--s1')),borderRadius:2,borderSkipped:false,categoryPercentage:.9,barPercentage:.9}]},options:c5,plugins:[crosshair]});
+
+  const sn=new Array(M.length).fill(0); let si=0, so=0;
+  for(const [m,k,co,v] of DATA.rows){ if(co!==2) continue; const i=idx[m]; if(i===undefined) continue; sn[i]+=v; if(i>=lo&&i<=hi){ v>0?si+=v:so+=v; } }
+  document.getElementById('saSum').textContent=`Kept out of the personal charts above. Over this range: ${fmt(si)} in, ${fmt(-so)} out, ${fmt(si+so)} net. Transfers from your own accounts are left out.`;
+  const snc=cut(sn), c6=base(); c6.layout.padding.right=8; c6.plugins.tooltip.itemSort=undefined;
+  c6.plugins.tooltip.callbacks.label=i=>' '+(i.raw<0?'Lost ':'Kept ')+fmt(Math.abs(i.raw));
+  mk('c6',{type:'bar',data:{labels,datasets:[{label:'{{group2_title}} kept or lost',data:snc,backgroundColor:snc.map(v=>v<0?css('--s8'):css('--s1')),borderRadius:2,borderSkipped:false,categoryPercentage:.9,barPercentage:.9}]},options:c6,plugins:[crosshair]});
+
+  const c3=base(); c3.plugins.endLabels=true;
+  mk('c3',{type:'line',data:{labels,datasets:[
+    {label:'Income',data:cut(smooth(d.income,n)),borderColor:css('--s1'),backgroundColor:css('--s1'),pointBackgroundColor:css('--s1')},
+    {label:'Spending',data:cut(smooth(d.spend,n)),borderColor:css('--s2'),backgroundColor:css('--s2'),pointBackgroundColor:css('--s2')}
+  ]},options:c3,plugins:[crosshair,gapBand,endLabels]});
+
+  const rows=labels.map((m,j)=>{ const i=lo+j; return `<tr><td>${m}</td>${EXP.map(k=>`<td>${fmt(d.exp[k][i])}</td>`).join('')}<td>${fmt(d.spend[i])}</td><td>${fmt(d.income[i])}</td><td>${fmt(net[i])}</td><td>${fmt(d.invested[i])}</td></tr>`; }).reverse().join('');
+  document.getElementById('tbl').innerHTML=`<table><thead><tr><th>Month</th>${EXP.map(k=>`<th>${k}</th>`).join('')}<th>Total spending</th><th>Income</th><th>Kept</th><th>Invested</th></tr></thead><tbody>${rows}</tbody></table>`;
+
+  document.getElementById('from').value=labels[0]; document.getElementById('to').value=labels[labels.length-1];
+  document.getElementById('smooth').value=String(st.smooth);
+  ['oneoff','prop','invspent'].forEach(k=>document.getElementById(k).checked=st[k]); document.getElementById('prop2').checked=st.prop;
+  const span=hi-lo+1, last=M.indexOf(CFG.lastMonth);
+  document.querySelectorAll('[data-r]').forEach(bn=>{ const r=bn.dataset.r; bn.setAttribute('aria-pressed', String(hi===last && (r==='all'? lo===0 : span===+r))); });
+  save();
+}
+
+document.querySelectorAll('[data-r]').forEach(bn=>bn.onclick=()=>{ const r=bn.dataset.r, last=M.indexOf(CFG.lastMonth); st.to=M[last]; st.from = r==='all'?M[0]:M[Math.max(0,last-(+r)+1)]; render(); });
+document.getElementById('from').onchange=e=>{ if(idx[e.target.value]!==undefined){ st.from=e.target.value; render(); } };
+document.getElementById('to').onchange=e=>{ if(idx[e.target.value]!==undefined){ st.to=e.target.value; render(); } };
+document.getElementById('pay2224').value=st.pay2224||'';
+document.getElementById('pay2224').oninput=e=>{ st.pay2224=+e.target.value||0; render(); };
+document.getElementById('zoomBack').onclick=()=>{ st.zoom=null; render(); };
+document.getElementById('prop2').onchange=e=>{ st.prop=e.target.checked; render(); };
+document.getElementById('smooth').onchange=e=>{ st.smooth=+e.target.value; render(); };
+['oneoff','prop','invspent'].forEach(k=>document.getElementById(k).onchange=e=>{ st[k]=e.target.checked; render(); });
+document.getElementById('legend2').onclick=e=>{ const c=e.target.closest('.chip'); if(!c) return; const k=c.dataset.k; st.hidden.has(k)?st.hidden.delete(k):st.hidden.add(k); render(); };
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', render);
+render();
+</script>
+</body>
+</html>

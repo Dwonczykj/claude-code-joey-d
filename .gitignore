@@ -76,3 +76,10 @@ scheduled-tasks/**/*.txt
 # Local-only: describes where provider keys live
 skills/provider-keys/
 __pycache__/
+
+# money-flow skill: track the code, never the personal finance data
+!skills/money-flow/.gitignore
+!skills/money-flow/config.example.json
+!skills/money-flow/scripts/
+!skills/money-flow/scripts/**
+skills/money-flow/private/
