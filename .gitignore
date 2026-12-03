@@ -20,6 +20,8 @@ skills/**
 !skills/*/SKILL.md
 !skills/*/references/
 !skills/*/references/**
+!skills/statechart/scripts/
+!skills/statechart/scripts/**
 
 !local-plugins/
 !local-plugins/**
