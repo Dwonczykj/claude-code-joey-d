@@ -27,12 +27,13 @@ cat2 = {c: k for k, v in EXP.items() for c in v}
 rx = lambda key: P.get(key) or r'(?!x)x'  # empty pattern matches nothing
 
 
-def cls(r):
+def cls_(r):
     cp, c, a, d = r.cp, r.Category, r.Amount, str(r.Date)
     for o in C.get('overrides', []):  # payee-specific rules first
         if re.search(o['match'], cp) and a <= o.get('max_amount', 1e12) and d >= o.get('from', '') and d <= o.get('to', '9999') \
                 and c == o.get('category', c):  # bucket null = leave out (e.g. a card repayment)
-            return o['bucket']
+            if o.get('amount_multiple') and round(a % o['amount_multiple'], 2): continue  # e.g. cash in multiples of a lesson fee
+            return o['bucket'], o.get('name')
     if re.search(rx('property'), cp): return 'Property'
     if re.search(rx('investments'), cp) or c in ('Investments', 'Crypto'): return 'Investments'
     if re.search(rx('card_repayment'), cp): return None
@@ -46,15 +47,21 @@ def cls(r):
     return cat2.get(c, 'Other spending')
 
 
-df['b'] = df.apply(cls, axis=1)
+def cls(r):
+    out = cls_(r)
+    return out if isinstance(out, tuple) else (out, None)
+
+
+df[['b', 'nm']] = df.apply(cls, axis=1, result_type='expand')
 df = df[df.b.notna()]
 df['co'] = df.Account.map(C.get('groups', {})).fillna(0).astype(int)  # 0 personal, 1 and 2 = own charts
 g = df.groupby(['m', 'b', 'co']).Amount.sum().round(2).reset_index()
 months = pd.period_range(C.get('first_month', df.m.min()), C['lastMonthData'], freq='M').astype(str).tolist()
-clean = lambda s: s.str.replace(r'\s+(BBP|BGC|FT|LONDON GB.*|GBR.*|GB\b.*)$', '', regex=True).str.strip().str.title().str[:40]
-pp = df[df.b == 'Payments to people'].assign(n=lambda x: clean(x.cp))
+_clean = lambda s: s.str.replace(r'\s+(BBP|BGC|FT|LONDON GB.*|GBR.*|GB\b.*)$', '', regex=True).str.strip().str.title().str[:40]
+clean = lambda x: x.nm.where(x.nm.notna(), _clean(x.cp))  # override name wins
+pp = df[df.b == 'Payments to people'].assign(n=clean)
 pg = pp.groupby(['m', 'n', 'co']).Amount.sum().round(2).reset_index()
-tx = df[df.co == 0].assign(n=lambda x: clean(x.cp), Date=lambda x: x.Date.astype(str).str[:10])
+tx = df[df.co == 0].assign(n=clean, Date=lambda x: x.Date.astype(str).str[:10])
 data = {'months': months, 'rows': g.values.tolist(), 'people': pg.values.tolist(),
         'tx': tx[['Date', 'n', 'b', 'Amount']].round(2).values.tolist()}
 

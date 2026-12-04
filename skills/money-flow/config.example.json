@@ -1,84 +1,91 @@
 {
- "export_xlsx": "~/path/to/emma-export.xlsx",
- "sheet": "Primary",
- "first_month": "2015-11",
- "lastMonthData": "2026-12",
- "exclude_accounts": [
-  "GBP Wallet",
-  "Revolut Crypto"
- ],
- "groups": {
-  "Business Account Name": 1,
-  "Rental Property Account Name": 2
- },
- "extra_categories": {},
- "oneoff_min": 20000,
- "patterns": {
-  "investments": "WWW\\.HL\\.CO|HLAM|HARGREAVES|HL INVESTMENT|PLUM FINTECH|^PLUM\\b|TRADING 212|SEEDRS|CHIP FINANCIAL|CHIP SAVINGS|COINBASE|CB PAYMENTS|BINANCE|BINA\\*|PAYWARD|KRAKEN|EXCHANGED (TO|FROM) (BTC|XAU|ETH|SOL)|SOLD BITCOIN|\\bYBS\\b|YORKSHIRE BUILDING",
-  "property": "SOLICITOR NAME",
-  "card_repayment": "LLOYDS BANK PLATIN|LLOYDS BANK CREDIT|LLOYDS BANK CHOICE|CHOICE REWARDS|PLATINUM M/C|PAYMENT - THANK YOU|PAYMENT RECEIVED",
-  "self": "YOUR NAME|YOUR SURNAME Y\\b|SAVINGS|REVOLUT",
-  "rent": "LETTING AGENT NAME",
-  "oneoff": "FAMILY SURNAME|ESTATE NAME"
- },
- "overrides": [
-  {
-   "match": "BUILDER NAME",
-   "bucket": "Property",
-   "note": "house works"
+  "export_xlsx": "~/path/to/emma-export.xlsx",
+  "sheet": "Primary",
+  "first_month": "2015-11",
+  "lastMonthData": "2026-12",
+  "exclude_accounts": [
+    "GBP Wallet",
+    "Revolut Crypto"
+  ],
+  "groups": {
+    "Business Account Name": 1,
+    "Rental Property Account Name": 2
   },
-  {
-   "match": "PERSON NAME",
-   "bucket": "Property",
-   "max_amount": -1000,
-   "from": "2026-06"
+  "extra_categories": {},
+  "oneoff_min": 20000,
+  "patterns": {
+    "investments": "WWW\\.HL\\.CO|HLAM|HARGREAVES|HL INVESTMENT|PLUM FINTECH|^PLUM\\b|TRADING 212|SEEDRS|CHIP FINANCIAL|CHIP SAVINGS|COINBASE|CB PAYMENTS|BINANCE|BINA\\*|PAYWARD|KRAKEN|EXCHANGED (TO|FROM) (BTC|XAU|ETH|SOL)|SOLD BITCOIN|\\bYBS\\b|YORKSHIRE BUILDING",
+    "property": "SOLICITOR NAME",
+    "card_repayment": "LLOYDS BANK PLATIN|LLOYDS BANK CREDIT|LLOYDS BANK CHOICE|CHOICE REWARDS|PLATINUM M/C|PAYMENT - THANK YOU|PAYMENT RECEIVED",
+    "self": "YOUR NAME|YOUR SURNAME Y\\b|SAVINGS|REVOLUT",
+    "rent": "LETTING AGENT NAME",
+    "oneoff": "FAMILY SURNAME|ESTATE NAME"
   },
-  {
-   "match": "SHOP NAME",
-   "bucket": "Shopping & subs"
-  },
-  {
-   "match": "LLOYDS BANK",
-   "category": "Subscriptions",
-   "max_amount": -500,
-   "bucket": null
+  "overrides": [
+    {
+      "match": "^CASH AT",
+      "category": "Cash",
+      "amount_multiple": 50,
+      "bucket": "Health & fitness",
+      "name": "Lessons (cash)"
+    },
+    {
+      "match": "BUILDER NAME",
+      "bucket": "Property",
+      "note": "house works"
+    },
+    {
+      "match": "PERSON NAME",
+      "bucket": "Property",
+      "max_amount": -1000,
+      "from": "2026-06"
+    },
+    {
+      "match": "SHOP NAME",
+      "bucket": "Shopping & subs"
+    },
+    {
+      "match": "LLOYDS BANK",
+      "category": "Subscriptions",
+      "max_amount": -500,
+      "bucket": null
+    }
+  ],
+  "balances": [
+    [
+      "Savings account",
+      10000.0
+    ],
+    [
+      "Stocks ISA",
+      5000.0
+    ],
+    [
+      "Current account",
+      1000.0
+    ]
+  ],
+  "page": {
+    "gap": [
+      "2025-10",
+      "2026-03"
+    ],
+    "payGap": [
+      "2022-01",
+      "2025-03"
+    ],
+    "lastMonth": "2026-11",
+    "defaultFrom": "2019-01",
+    "text": {
+      "prop_label": "Property buys, sales and house works",
+      "prop_label_short": "the house (purchase, sale and works)",
+      "balances_date": "1 Jan 2027",
+      "invest_names": "YBS, Plum, Trading 212, HL, Seedrs, Chip, crypto and others",
+      "group1_title": "Company account",
+      "group2_title": "Rental property account",
+      "wealth_missing": "Houses, pensions and the mortgage are not in it.",
+      "gap_note": "Fixes for gaps in the export: the grey months use what you kept on average in the 6 months before. If salary is missing for a stretch, type your usual take-home pay here:",
+      "notes_html": "      <li>Card repayments and transfers between your own accounts are left out, so nothing is counted twice.</li>"
+    }
   }
- ],
- "balances": [
-  [
-   "Savings account",
-   10000.0
-  ],
-  [
-   "Stocks ISA",
-   5000.0
-  ],
-  [
-   "Current account",
-   1000.0
-  ]
- ],
- "page": {
-  "gap": [
-   "2025-10",
-   "2026-03"
-  ],
-  "payGap": [
-   "2022-01",
-   "2025-03"
-  ],
-  "lastMonth": "2026-11",
-  "defaultFrom": "2019-01",
-  "text": {
-   "prop_label": "Property buys, sales and house works",
-   "prop_label_short": "the house (purchase, sale and works)",
-   "balances_date": "1 Jan 2027",
-   "invest_names": "YBS, Plum, Trading 212, HL, Seedrs, Chip, crypto and others",
-   "group1_title": "Company account",
-   "group2_title": "Rental property account",
-   "wealth_missing": "Houses, pensions and the mortgage are not in it.",
-   "gap_note": "Fixes for gaps in the export: the grey months use what you kept on average in the 6 months before. If salary is missing for a stretch, type your usual take-home pay here:",
-   "notes_html": "      <li>Card repayments and transfers between your own accounts are left out, so nothing is counted twice.</li>"
-  }
- }
 }

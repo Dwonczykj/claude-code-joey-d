@@ -283,8 +283,13 @@ function render(){
     (vv[k]||(vv[k]=new Array(vm.length).fill(0)))[j]-=a; all[j]-=a; if(a>-100) small[j]-=a; }
   const vl=Object.entries(vv).map(([n,r])=>[n,r,r.reduce((s,x)=>s+x,0)]).filter(r=>r[2]>0).sort((a,b)=>b[2]-a[2]);
   const cell=v=>`<td>${Math.round(v)?fmt(v):''}</td>`, row=(n,r,t,th)=>{const c=th?'th':'td'; return `<tr><${c}>${n}</${c}>${r.map(cell).join('')}<${c}>${fmt(t)}</${c}><${c}>${fmt(t/vm.length)}</${c}></tr>`;};
-  const vsum=r=>r.reduce((s,x)=>s+x,0), top=vl.slice(0,40), rest=vm.map((_,j)=>all[j]-top.reduce((s,r)=>s+r[1][j],0));
-  document.getElementById('vend').innerHTML=`<table><thead><tr><th>Vendor</th>${vm.map(m=>`<th>${m}</th>`).join('')}<th>Total</th><th>Per month</th></tr></thead><tbody>${top.map(([n,r,t])=>row(n,r,t)).join('')}${row(`All other ${vl.length-top.length} vendors`,rest,vsum(rest),1)}${row('Purchases under £100 each',small,vsum(small),1)}${row('All spending',all,vsum(all),1)}</tbody></table>`;
+  const vsum=r=>r.reduce((s,x)=>s+x,0), top=vl.slice(0,40);
+  // split the long tail by spending type; Emma's untagged "General" is mostly bars, meals out and friends
+  const topSet=new Set(top.map(r=>r[0])), rb={};
+  for(const [d,n,b,a] of DATA.tx){ const m=d.slice(0,7); if(!vset.has(m)||!EXP.includes(b)||topSet.has(vn(n))) continue; (rb[b]||(rb[b]=new Array(vm.length).fill(0)))[vm.indexOf(m)]-=a; }
+  const rlab=b=>b==='Payments to people'?'Untagged: mostly bars, meals out, friends':b;
+  const restRows=Object.entries(rb).map(([b,r])=>[b,r,vsum(r)]).filter(r=>Math.round(r[2])>0).sort((a,b)=>b[2]-a[2]).map(([b,r,t])=>row('&nbsp;&nbsp;'+rlab(b),r,t)).join('');
+  document.getElementById('vend').innerHTML=`<table><thead><tr><th>Vendor</th>${vm.map(m=>`<th>${m}</th>`).join('')}<th>Total</th><th>Per month</th></tr></thead><tbody>${top.map(([n,r,t])=>row(n,r,t)).join('')}<tr><th colspan="${vm.length+3}">All other ${vl.length-top.length} vendors, by type</th></tr>${restRows}${row('Purchases under £100 each',small,vsum(small),1)}${row('All spending',all,vsum(all),1)}</tbody></table>`;
   const cin=new Array(M.length).fill(0), cout=new Array(M.length).fill(0);
   for(const [m,k,co,v] of DATA.rows){ if(co!==1) continue; const i=idx[m]; if(i===undefined) continue; (v>0?cin:cout)[i]+=v; }
   const cn=cut(cin.map((v,i)=>v+cout[i])), ci=cut(cin).reduce((s,v)=>s+v,0), cx=cut(cout).reduce((s,v)=>s+v,0);
