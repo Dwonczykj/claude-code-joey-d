@@ -15,6 +15,7 @@ Turns an Emma bank export (`.xlsx`) and app screenshots of balances into one sel
 | `scripts/template.html` | The page (Chart.js 4.4.1 from cdnjs); `{{text}}`, `__CFG__` and `__DATA__` are filled by build.py | yes |
 | `config.example.json` | Shape of the config, with dummy values | yes |
 | `private/config.json` | Joey's real rules, labels, gaps and balances | **no** |
+| `.env` | `EMMA_SHEET_URL`: the Google Sheet Joey keeps his Emma export in, kept current | **no** |
 | `private/builds/<date>/` | Each build: `manifest.md` (input paths, facts given), `screenshots/`, `money-flow.html` | **no** |
 
 Everything under `private/` holds personal finance data. Never copy it into a tracked file, a commit, a PR or an outside service.
@@ -23,7 +24,7 @@ Everything under `private/` holds personal finance data. Never copy it into a tr
 
 1. **Start from the last build.** List `private/builds/` and read the newest `manifest.md` and `private/config.json`. If neither exists, copy `config.example.json` to `private/config.json`.
 2. **Ask for inputs**, in one message, offering the last build's values as defaults:
-   - the new Emma export path (Emma app → Settings → Export data → xlsx);
+   - the new Emma export. First read `EMMA_SHEET_URL` from `.env`: that sheet is kept up to date, so download it as xlsx (google-workspace skill, or the browser pane at `<url minus /edit…>/export?format=xlsx`) into `private/builds/<date>/` and use that path. Only if `.env` is missing or the download fails, ask for a file (Emma app → Settings → Export data → xlsx). Never copy the URL into a tracked file;
    - screenshots of each account's balance today (savings, ISAs, brokers, current accounts, credit card owed);
    - anything that changed: loans owed to or by Joey, house value and mortgage, new payees to reclassify, accounts to split out, months known to be missing.
    Read every screenshot and type the figures into `balances` in `private/config.json`. Update `balances_date`, `lastMonthData` (last month in the export), `page.lastMonth` (last full month) and the export path.

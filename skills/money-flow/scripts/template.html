@@ -129,6 +129,12 @@ th{position:sticky;top:0;background:var(--surface-1);color:var(--text-secondary)
   </div>
 
   <div class="card">
+    <h2>Where spending goes, by vendor and month</h2>
+    <p class="d">Every shop, service and person you spent with, for up to the last 12 months of the range picked above, biggest first. Leaves out house buys, investing and moves between your own accounts. The bottom rows show how much small purchases add up to.</p>
+    <div class="tbl" id="vend"></div>
+  </div>
+
+  <div class="card">
     <h2>Income and spending, per month</h2>
     <p class="d">When the orange line sits above the blue one, you are spending more than you earn.</p>
     <div class="box"><canvas id="c3" role="img" aria-label="Monthly income and total spending"></canvas></div>
@@ -269,6 +275,16 @@ function render(){
   const pl=Object.entries(pm).filter(([,p])=>p.t>0).sort((a,b)=>b[1].t-a[1].t), ptot=pl.reduce((s,[,p])=>s+p.t,0);
   document.getElementById('ppl').innerHTML=`<table><thead><tr><th>Paid to</th><th>Total</th><th>Months paid</th><th>Last paid</th><th>Share</th></tr></thead><tbody>${pl.slice(0,40).map(([n,p])=>`<tr><td>${n}</td><td>${fmt(p.t)}</td><td>${p.c}</td><td>${p.last}</td><td>${(100*p.t/ptot).toFixed(0)}%</td></tr>`).join('')}<tr><th>All ${pl.length} payees</th><th>${fmt(ptot)}</th><th></th><th></th><th></th></tr></tbody></table>`;
 
+
+  // vendor x month: built from DATA.tx, spending buckets only
+  const vm=M.slice(Math.max(lo,hi-11),hi+1), vset=new Set(vm), vn=n=>n.replace(/\*.*| \d.*/,'').trim()||n;
+  const vv={}, small=new Array(vm.length).fill(0), all=new Array(vm.length).fill(0);
+  for(const [d,n,b,a] of DATA.tx){ const m=d.slice(0,7); if(!vset.has(m)||!EXP.includes(b)) continue; const j=vm.indexOf(m), k=vn(n);
+    (vv[k]||(vv[k]=new Array(vm.length).fill(0)))[j]-=a; all[j]-=a; if(a>-100) small[j]-=a; }
+  const vl=Object.entries(vv).map(([n,r])=>[n,r,r.reduce((s,x)=>s+x,0)]).filter(r=>r[2]>0).sort((a,b)=>b[2]-a[2]);
+  const cell=v=>`<td>${Math.round(v)?fmt(v):''}</td>`, row=(n,r,t,th)=>{const c=th?'th':'td'; return `<tr><${c}>${n}</${c}>${r.map(cell).join('')}<${c}>${fmt(t)}</${c}><${c}>${fmt(t/vm.length)}</${c}></tr>`;};
+  const vsum=r=>r.reduce((s,x)=>s+x,0), top=vl.slice(0,40), rest=vm.map((_,j)=>all[j]-top.reduce((s,r)=>s+r[1][j],0));
+  document.getElementById('vend').innerHTML=`<table><thead><tr><th>Vendor</th>${vm.map(m=>`<th>${m}</th>`).join('')}<th>Total</th><th>Per month</th></tr></thead><tbody>${top.map(([n,r,t])=>row(n,r,t)).join('')}${row(`All other ${vl.length-top.length} vendors`,rest,vsum(rest),1)}${row('Purchases under £100 each',small,vsum(small),1)}${row('All spending',all,vsum(all),1)}</tbody></table>`;
   const cin=new Array(M.length).fill(0), cout=new Array(M.length).fill(0);
   for(const [m,k,co,v] of DATA.rows){ if(co!==1) continue; const i=idx[m]; if(i===undefined) continue; (v>0?cin:cout)[i]+=v; }
   const cn=cut(cin.map((v,i)=>v+cout[i])), ci=cut(cin).reduce((s,v)=>s+v,0), cx=cut(cout).reduce((s,v)=>s+v,0);
